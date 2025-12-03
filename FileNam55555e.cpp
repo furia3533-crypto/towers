@@ -77,8 +77,7 @@ int main() {
 
     PrintTower(tower, n);
     SolveProblem(tower, n, tower_with_rings, desired_tower, n, rings_count);
-    //PrintTower(tower, n); // Последний раз распечатаем внутри SolveProblem в else
-
+    //PrintTower(tower, n); 
     for (size_t i = 0; i < 3; ++i) {
         delete[] tower[i];
     }
